@@ -53,7 +53,7 @@ input,textarea,select{font-family:inherit}
 
 /* CARD */
 .card{background:var(--card);border:1px solid var(--b);border-radius:var(--rl);padding:clamp(18px,3vw,26px);transition:var(--ease);position:relative;overflow:hidden}
-.card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(var(--ar),.05),transparent 60%);opacity:0;transition:var(--ease)}
+.card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(var(--ar),.05),transparent 60%);opacity:0;transition:var(--ease);pointer-events:none}
 .card:hover{border-color:var(--bh);background:var(--card2);transform:translateY(-4px);box-shadow:var(--glow)}
 .card:hover::before{opacity:1}
 
