@@ -382,6 +382,48 @@
   "timeline": [
     {
       "year": "2026",
+      "title": "ManaCore — MTG Tester & Simulator",
+      "desc": "A native Android companion for Magic: The Gathering Commander players — deck building, mulligan and draw-flow testing, and hundreds of on-device game simulations, with OCR card scanning and experimental Arduino/ESP32-driven automated scanning.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
+      "title": "CircuitSpace AI — Visual Circuit Designer",
+      "desc": "An AI-assisted visual circuit editor for Arduino and ESP32 that validates wiring, generates firmware, and uploads to hardware. Built with React, TypeScript and Vite, with a Rust/Tauri desktop shell — fully usable offline without an API key.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
+      "title": "Hatag — Browser-to-Browser File Transfer",
+      "desc": "A privacy-focused web app that sends files directly between devices over encrypted WebRTC, with QR/code pairing, offline support, and transfer verification — no account or cloud storage.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
+      "title": "E-Commerce & Custom Ordering Website",
+      "desc": "A responsive e-commerce site for an engraving and printing business — product catalog and search, shopping cart, online ordering and quotation flow, customer messaging, and location integration.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
+      "title": "MathxTime Adventure",
+      "desc": "A fantasy math adventure game for Android where kids solve problems by handwriting answers, explore worlds, defeat bosses, and collect rewards while building confidence in the four operations.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
+      "title": "ThermoLink",
+      "desc": "The full Android successor to my Wireless IR Temperature Scanner — ESP8266/ESP32-powered contactless screening with live thermal imaging, guided face detection, a real-time web dashboard, and scan history export.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
+      "title": "Remote Control Cloner",
+      "desc": "An Android app that captures IR remote codes using Arduino or ESP hardware over Bluetooth, then replays them straight from the phone's IR blaster.",
+      "type": "project"
+    },
+    {
+      "year": "2026",
       "title": "Scanora — QR & Barcode Scanner · Maker",
       "desc": "A fully offline Android app for scanning and generating QR codes and barcodes, built with Kotlin and Jetpack — no internet required, no data collected, no compromises.",
       "type": "project"
@@ -405,7 +447,7 @@
       "type": "project"
     },
     {
-      "year": "2023",
+      "year": "2023 – Present",
       "title": "Robotics Specialist — Evolution Design E3000 Inc. (Orionstar Robotics)",
       "desc": "Develops Android mobile applications for Orionstar industrial robots, designs and implements performance upgrades, integrates robots with advanced industrial technologies, organizes robotics exhibitions at industry events, and performs troubleshooting and repairs on robotics components.",
       "type": "work"
@@ -447,7 +489,7 @@
       "type": "project"
     },
     {
-      "year": "2017",
+      "year": "2017 – 2023",
       "title": "Robotics Coach — ACE Electronic Technology Co., Ltd. (Abilix Robotics)",
       "desc": "Designed and developed robotics projects and models for educational use, optimized code for Abilix robots, coached students for robotics competitions, organized exhibits at events and schools, and tested electronics hardware including microcontrollers, shields, and modules.",
       "type": "work"
@@ -467,13 +509,13 @@
     {
       "year": "2016",
       "title": "BS Electronics Engineering — Graduated",
-      "desc": "Completed Bachelor of Science in Electronics Engineering at Iloilo Science and Technology University,  Iloilo City.",
+      "desc": "Completed Bachelor of Science in Electronics Engineering at Iloilo Science and Technology University, Iloilo City.",
       "type": "learning"
     },
     {
       "year": "2011",
       "title": "BS Electronics Engineering",
-      "desc": "Began Bachelor of Science in Electronics Engineering at  Iloilo Science and Technology University, La Paz, Iloilo City, Philippines.",
+      "desc": "Began Bachelor of Science in Electronics Engineering at Iloilo Science and Technology University, La Paz, Iloilo City, Philippines.",
       "type": "learning"
     }
   ],

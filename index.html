@@ -613,6 +613,11 @@ body::before{opacity:.35}
 .ct-lk:hover{background:var(--card2);transform:translateX(4px)}
 .ct-lk i{color:var(--a)}
 
+/* ko-fi support */
+.kofi-card{background:linear-gradient(135deg,rgba(255,94,91,.08),rgba(255,180,80,.06));border-color:rgba(255,94,91,.25)}
+.kofi-btn{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:999px;background:#FF5E5B;color:#fff;font-size:13px;font-weight:700;min-height:44px;transition:var(--ease)}
+.kofi-btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+
 /* footer, modals, toast */
 footer{border-top:1px solid var(--b)}
 .ft-logo{font-family:var(--fd);font-weight:800;letter-spacing:-.03em}
@@ -760,6 +765,7 @@ footer{border-top:1px solid var(--b)}
         <a href="https://www.hackster.io/engrpandaece" target="_blank" class="soc-ico" title="Hackster"><i class="fa-solid fa-microchip"></i></a>
         <a href="https://play.google.com/store/apps/developer?id=engrpandaece" target="_blank" class="soc-ico" title="Google Play"><i class="fa-brands fa-google-play"></i></a>
         <a href="https://www.instructables.com/member/ECEPanda/" target="_blank" class="soc-ico" title="Instructables"><i class="fa-solid fa-wrench"></i></a>
+        <a href="https://ko-fi.com/engrpanda" target="_blank" rel="noopener" class="soc-ico" title="Support me on Ko-fi"><i class="fa-solid fa-mug-hot"></i></a>
       </div>
     </div>
   </div>
@@ -949,6 +955,12 @@ footer{border-top:1px solid var(--b)}
           <div style="font-size:36px;margin-bottom:12px;">🤖</div>
           <h3 style="font-family:var(--fd);font-size:18px;font-weight:700;margin-bottom:6px;">John Rey Cabatana</h3>
           <p style="font-size:13px;color:var(--t2);line-height:1.7;">Electronics Engineer based in Manila, Philippines, with hands-on experience in robotics, embedded systems, and mobile and desktop software.</p>
+        </div>
+        <div class="card kofi-card">
+          <div style="font-size:30px;margin-bottom:10px;">☕</div>
+          <h3 style="font-family:var(--fd);font-size:17px;font-weight:700;margin-bottom:6px;">Like my work?</h3>
+          <p style="font-size:13px;color:var(--t2);line-height:1.7;margin-bottom:14px;">If one of my apps, projects, or tutorials helped you, you can support me with a coffee on Ko-fi. It keeps the projects coming!</p>
+          <a href="https://ko-fi.com/engrpanda" target="_blank" rel="noopener" class="kofi-btn"><i class="fa-solid fa-mug-hot"></i> Support me on Ko-fi</a>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
           <div class="card" style="text-align:center;">
