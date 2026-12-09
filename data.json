@@ -97,14 +97,14 @@
       "icon": "🔌",
       "desc": "<p>An AI-assisted visual circuit editor for Arduino and ESP32. Place components, wire them up on a canvas, and it validates the circuit and generates the firmware. Describe a circuit and the AI builds it, then edit it visually, validate, generate code and upload to hardware.</p><ul><li>Drag-to-wire canvas plus a pin tree, with Fritzing-style manual wire routing and undo</li><li>Live validation with seven rules (missing LED resistor, over-voltage, power shorts, pin conflicts, power budget) — errors block upload</li><li>AI is optional: the canvas, validation and code generation work with no API key or internet, including an offline assistant with built-in circuit recipes</li><li>Runs in the browser; the Tauri desktop app adds USB upload and native file dialogs</li></ul><p>Built with React, TypeScript and Vite, with a Rust/Tauri desktop shell.</p>",
       "image": "sc/circuitspace.png",
-      "link": "https://circuitspace-ai.vercel.app/",
+      "link": "https://engrpanda.github.io/CircuitSpaceAI/",
       "github": "",
       "tags": [
         "embedded",
-        "arduino",
-        "esp",
+        "web",
         "ai",
-        "web"
+        "arduino",
+        "esp"
       ],
       "featured": false,
       "status": ""
