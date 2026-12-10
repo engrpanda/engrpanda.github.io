@@ -74,6 +74,23 @@
   ],
   "projects": [
     {
+      "id": "p1796860800000",
+      "title": "Lantaw — Cast Your Phone to Any TV",
+      "year": "2026",
+      "icon": "📺",
+      "desc": "<p>A free, open-source app that shows an Android phone or laptop on a TV or computer over your own Wi-Fi. No Chromecast, no account and no internet needed.</p><ul><li>Works with the Lantaw TV app (Android TV, Google TV, Fire TV), a Windows desktop app, a smart TV's web browser, or its built-in player</li><li>Picture and sound over WebRTC, with automatic fallback modes for older TVs</li><li>Simple pairing with a 4-digit code or QR code</li><li>Classroom tools: document camera, whiteboard, pen, laser pointer, timer and spotlight</li><li>Present PDFs and photos, then share the lesson notes with students by QR code</li><li>The phone, TV and Windows apps update themselves from GitHub releases</li></ul><p>Built with Kotlin, WebRTC, Electron and plain JavaScript.</p>",
+      "image": "https://engrpanda.github.io/lantaw/img/logo.png",
+      "link": "https://engrpanda.github.io/lantaw/",
+      "github": "https://github.com/engrpanda/lantaw",
+      "tags": [
+        "mobile",
+        "pc-apps",
+        "web"
+      ],
+      "featured": false,
+      "status": ""
+    },
+    {
       "id": "p1790000000001",
       "title": "ManaCore — MTG Tester & Simulator",
       "year": "2026",
@@ -380,6 +397,12 @@
     }
   ],
   "timeline": [
+    {
+      "year": "2026",
+      "title": "Lantaw — Cast Your Phone to Any TV",
+      "desc": "A free, open-source Android, Android TV and Windows app that casts a phone's screen and sound over local Wi-Fi, with classroom tools for teachers: document camera, whiteboard, file presenting and QR-shared notes.",
+      "type": "project"
+    },
     {
       "year": "2026",
       "title": "ManaCore — MTG Tester & Simulator",
